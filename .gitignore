@@ -1,0 +1,5 @@
+__pycache__/
+venv/
+data/
+submissions/*.csv
+.DS_Store
